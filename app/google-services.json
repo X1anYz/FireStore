@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "199555769134",
+    "project_id": "project-7244972655441502905",
+    "storage_bucket": "project-7244972655441502905.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199555769134:android:3938eacccdf0379b09d0bf",
+        "android_client_info": {
+          "package_name": "tw.edu.pu.csim.tcyang.firestore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuaNaLj-PB4jDsdWuQwV0vx5F-f6Bza1M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
